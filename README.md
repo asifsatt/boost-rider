@@ -1,4 +1,4 @@
-# Boost Rider
+# Boostwave
 
 An original arcade tunnel racer with 20 stages. Built game files only.
 
